@@ -7,6 +7,7 @@
 - Firebase (Auth, Firestore, Storage)
 - Riverpod State Management
 - DSA (ongoing)
+- Node.js
 
 ## 🔨 Currently Building
 - Firebase Storage integration
